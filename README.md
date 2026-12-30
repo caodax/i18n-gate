@@ -121,3 +121,4 @@ Repo name: i18n-gate
 Description: A zero-dependency CLI plus glossary and README template that keeps Chinese out of code comments and keeps zh/en dictionaries aligned.
 Topics: cli, i18n, agent-skills, open-source, static-analysis, no-dependencies
 Visibility: public
+Repository: https://github.com/caodax/i18n-gate

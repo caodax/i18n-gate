@@ -1,0 +1,12 @@
+[package]
+name = "i18n-gate"
+version = "0.1.0"
+edition = "2021"
+description = "A zero-dependency CLI plus glossary and README template that keeps Chinese out of code comments and keeps zh/en dictionaries aligned."
+license = "MIT"
+
+[[bin]]
+name = "i18n-gate"
+path = "src/main.rs"
+
+[dependencies]
